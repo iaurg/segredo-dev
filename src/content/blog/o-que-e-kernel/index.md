@@ -3,7 +3,7 @@ title: 'O que é kernel e para que serve'
 slug: o-que-e-kernel
 description: 'Kernel é o núcleo do sistema operacional: a ponte entre os programas e o hardware. Entenda o que ele faz e por que todo sistema depende dele.'
 date: "2021-11-28T03:20:50.000Z"
-updated: "2026-09-20T00:00:00.000Z"
+updated: "2026-12-20T00:00:00.000Z"
 topico: fundamentos
 destaque: true
 authors: ['iaurg']
@@ -62,6 +62,8 @@ No microkernel o kernel faz o mínimo e o resto roda fora, no user space. Fica m
 O híbrido fica no meio: parte dos serviços dentro do kernel, parte fora. É o caso do Windows NT e do XNU, da Apple.
 
 Nenhum dos três é o certo. É escolha de projeto, e ela foi discutida por anos: em 1992 Linus Torvalds e Andrew Tanenbaum, autor do MINIX, brigaram publicamente sobre isso numa lista de e-mails. Tanenbaum achava o design monolítico do Linux ultrapassado. Trinta anos depois o debate nunca foi resolvido de verdade, e os dois designs continuam em uso.
+
+Se você quiser ver isso em movimento, o OS Visualized tem uma [lição animada sobre os designs de kernel](https://os-visualized.vercel.app/#/kernel-designs/1), em inglês. São sete passos que passam pelo monolítico, pelo microkernel e pelo custo das mensagens entre as partes, além do kernel em camadas, que eu não cobri aqui.
 
 ## Onde está o kernel que você usa
 
